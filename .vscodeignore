@@ -1,0 +1,14 @@
+.vscode/**
+.vscode-test/**
+.gitignore
+.git/**
+node_modules/**
+test/**
+**/*.test.js
+**/*.spec.js
+.eslintrc*
+.prettierrc*
+*.map
+*.md
+!README.md
+!CHANGELOG.md

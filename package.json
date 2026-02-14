@@ -1,0 +1,64 @@
+{
+  "name": "swiss-iban-validator",
+  "displayName": "Swiss IBAN Validator",
+  "description": "Validate Swiss IBANs, identify banks by clearing number, and detect QR-IBANs. Essential tool for Swiss fintech developers.",
+  "version": "1.0.0",
+  "publisher": "ERPLight",
+  "homepage": "https://erplight.ch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erplight-ch/swiss-iban-validator"
+  },
+  "bugs": {
+    "url": "https://github.com/erplight-ch/swiss-iban-validator/issues"
+  },
+  "author": {
+    "name": "ERPLight",
+    "url": "https://erplight.ch"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "swiss",
+    "iban",
+    "qr-rechnung",
+    "switzerland",
+    "banking",
+    "validation",
+    "qr-invoice",
+    "fintech"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "swiss-iban.validate",
+        "title": "Swiss IBAN: Validate"
+      },
+      {
+        "command": "swiss-iban.validateSelection",
+        "title": "Swiss IBAN: Validate Selection"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "swiss-iban.validateSelection",
+          "when": "editorHasSelection",
+          "group": "swiss-iban"
+        }
+      ]
+    }
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1a1a2e",
+    "theme": "dark"
+  },
+  "license": "MIT"
+}
